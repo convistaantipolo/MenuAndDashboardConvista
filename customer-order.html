@@ -757,6 +757,8 @@
     { id: 'pd13', category: 'Pinoy Dish', name: 'Ginisang Ampalaya', description: 'Made with love, made for you.', price: 359.0 },
     { id: 'pd14', category: 'Pinoy Dish', name: 'Crispy Pakbet', description: 'Made with love, made for you.', price: 359.0 },
     { id: 'pd15', category: 'Pinoy Dish', name: 'Tortang Talong', description: 'Made with love, made for you.', price: 249.0 },
+    { id: 'p98222a4', category: 'Pinoy Dish', name: 'Fried Rice Platter', description: '', price: 170.0 },
+    { id: 'pa979f2c', category: 'Pinoy Dish', name: 'Plain Rice Platter', description: '', price: 150.0 },
     { id: 'ps01', category: 'Pasta', name: 'Spanish Sardines', description: 'Savory sardines, garlic, olive oil, and a hint of spice.', price: 279.0 },
     { id: 'ps02', category: 'Pasta', name: 'Chicken Alfredo', description: 'Creamy, rich, and indulgent. A classic you\'ll love.', price: 289.0 },
     { id: 'ps03', category: 'Pasta', name: 'Creamy Carbonara', description: 'Rich and creamy sauce with bacon and a touch of parmesan.', price: 289.0 },
@@ -922,6 +924,8 @@
     { id: 'p6c9b3f7', category: 'Additionals', name: 'Fried Rice', description: '', price: 40.0 },
     { id: 'p9dc869d', category: 'Additionals', name: 'Mashed Potato', description: '', price: 50.0 },
     { id: 'p8304f59', category: 'Additionals', name: 'Upgrade Milk to Oat Milk', description: '', price: 50.0 },
+    { id: 'frp01', category: 'Additionals', name: 'Fried Rice Platter', description: '', price: 170.0 },
+    { id: 'prp01', category: 'Additionals', name: 'Plain Rice Platter', description: '', price: 150.0 },
   ];
 
   // Real item photos from the restaurant's own POS/inventory system (same Supabase database), resized and
@@ -1612,7 +1616,7 @@
   // ---- Promo: 1 FREE iced tea pitcher for every 2 Pinoy Dishes (Pancit doesn't count) ----
   const PROMO = {
     category: 'Pinoy Dish',
-    excludeIds: ['pc01', 'pc02', 'pc03'],     // the three Pancit items
+    excludeIds: ['pc01', 'pc02', 'pc03', 'p98222a4', 'pa979f2c'],     // the three Pancit items + Fried/Plain Rice Platter
     dishesPerFree: 2,
     freeName: 'Iced Tea Pitcher (FREE)',
     freeCategory: 'Refreshers'                // a drink category, so kitchen/barista boards flag it as a drink
